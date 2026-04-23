@@ -1,0 +1,59 @@
+/* ============================================================
+   TAGS STYLES
+   ============================================================ */
+
+.todo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.tag-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--accent-muted);
+  color: var(--accent);
+  border: 1px solid rgba(108, 99, 255, 0.2);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+.tag-badge:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Tags Input in TodoInput */
+.tags-input {
+  flex: 0 0 140px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-family: inherit;
+  color: var(--text-primary);
+  outline: none;
+  transition: all 0.2s;
+}
+
+.tags-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-muted);
+}
+
+.tags-input::placeholder {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .tags-input {
+    flex: 1 1 100%;
+    margin-top: 8px;
+  }
+}

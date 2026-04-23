@@ -1,0 +1,28 @@
+/* App-level styles — all styles live in index.css */
+/* 🌞 Light Theme */
+body.light {
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* 🌙 Dark Theme */
+body.dark {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* Smooth transition */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Optional: Card styling (matches your auth-card UI) */
+body.dark .auth-card {
+  background-color: #1f2937;
+  color: white;
+}
+
+body.light .auth-card {
+  background-color: white;
+  color: black;
+}
